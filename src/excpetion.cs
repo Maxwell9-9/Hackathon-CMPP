@@ -19,4 +19,9 @@ class ParkingSpotNotAvailableException : Exception
     }
 }
 
-    
+class SpotNotOccupiedException : Exception
+{
+    public SpotNotOccupiedException(string message) : base(message)
+    {
+    }
+}    
