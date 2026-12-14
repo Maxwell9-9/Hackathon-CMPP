@@ -5,8 +5,9 @@
 {"id": "P3", "size": "compact", "available": false}
 ], 
 "vehicles": [ 
-{"plate": "ABC123", "size": "compact"}, 
-{"plate": "XYZ789", "size": "large"} ,
-{"plate": "LMN456", "size": "large"}
+{"plate": "XYZ789", "size": "large"},
+{"plate": "LMN456", "size": "large"},
+{"plate": "DEF321", "size": "compact"},
+{"plate": "GHI654", "size": "compact"}
 ] 
 } 

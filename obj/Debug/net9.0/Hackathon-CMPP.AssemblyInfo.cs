@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Hackathon-CMPP")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+5705e27f1a505e39cb48dc807e76aa8f0984a596")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+0fc1d3909c6e0c211b9788ce6d8659ed1125958d")]
 [assembly: System.Reflection.AssemblyProductAttribute("Hackathon-CMPP")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Hackathon-CMPP")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

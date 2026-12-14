@@ -20,6 +20,7 @@ class ParkingLot
             {
                 spot.Available = true;
                 Console.WriteLine($"Vehicle {vehicle.Plate} parked in spot {spot.Id}");
+                spot.Available = false;
                 return;
             }
         }
