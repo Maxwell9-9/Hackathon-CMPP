@@ -1,18 +1,17 @@
-class Vehicle
+public class Vehicle
 {
-    private string plate { get; set; }
-    private string size { get; set; }
+    public string  Plate { get; set; }
+    public string Size { get; set; }
 
     public Vehicle(string plate, string size) {
-        if (string.IsNullorEmpty(plate)) {
+        if (string.IsNullOrEmpty(plate)) {
             throw new InvalidVehicleException("Plate cannot be null or empty");
         }
         if (size != "compact" && size != "large") {
             throw new InvalidVehicleException("Size must be either 'compact' or 'large'");
         }
-        this.plate = plate;
-        this.size = size;   
+        this.Plate = plate;
+        this.Size = size;   
 
-        return (plate, size);
     }
 }

@@ -6,25 +6,40 @@ class Program
     static void Main()
     {
         string json = File.ReadAllText("data.json");
-        var data = JsonSerializer.Deserialize<JsonData>(json);
+        JsonData data = JsonSerializer.Deserialize<JsonData>(
+            json,
+            new JsonSerializerOptions { PropertyNameCaseInsensitive = true })
+            ?? throw new InvalidDataException("data.json did not contain a JSON object.");
+        
+        foreach (var vehicle in data.Vehicles)
+        {
+            try
+            {
+                var parkingLot = new ParkingLot(new List<ParkingSpot>(data.ParkingSpots));
+                parkingLot.ParkVehicle(vehicle);
+            }
+            catch (InvalidVehicleException ex)
+            {
+                Console.WriteLine($"Error: {ex.Message}");
+            }
+            catch (ParkingSpotNotAvailableException ex)
+            {
+                Console.WriteLine($"Error: {ex.Message}");
+            }
+        }
     }
 }
 
 public class JsonData
 {
-    public ParkingSpot[] ParkingSpots { get; set; }
-    public Vehicle[] Vehicles { get; set; }
+    public required ParkingSpot[] ParkingSpots { get; set; }
+    public required Vehicle[] Vehicles { get; set; }
 }
 
 public class ParkingSpot
 {
-    public string Id { get; set; }
-    public string Size { get; set; }
+    public required string Id { get; set; }
+    public required string Size { get; set; }
     public bool Available { get; set; }
 }
 
-public class Vehicle
-{
-    public string Plate { get; set; }
-    public string Size { get; set; }
-}

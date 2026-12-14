@@ -2,7 +2,6 @@ using System;
 using System.Collections.Generic;
 using System.Text.Json;
 using System.IO;
-using exceptions;
 
 class ParkingLot
 {
@@ -31,7 +30,7 @@ class ParkingLot
     {
         foreach (var spot in parkingSpots)
         {
-            if (!spot.Available && spot.Id == plate) 
+            if (!spot.Available) 
             {
                 spot.Available = false;
                 Console.WriteLine($"Vehicle {plate} removed from spot {spot.Id}");
@@ -53,6 +52,7 @@ class ParkingLot
         {
             if (spot.Available && spot.Size == size)
             {
+                Console.WriteLine($"Found available spot {spot.Id} for size {size}");
                 return spot;
             }
         }
