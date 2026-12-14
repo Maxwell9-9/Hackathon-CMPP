@@ -1,0 +1,16 @@
+C:\Users\maxwe\Desktop\Hackathon-CMPP\bin\Debug\net9.0\data.json
+C:\Users\maxwe\Desktop\Hackathon-CMPP\bin\Debug\net9.0\Hackathon-CMPP.exe
+C:\Users\maxwe\Desktop\Hackathon-CMPP\bin\Debug\net9.0\Hackathon-CMPP.deps.json
+C:\Users\maxwe\Desktop\Hackathon-CMPP\bin\Debug\net9.0\Hackathon-CMPP.runtimeconfig.json
+C:\Users\maxwe\Desktop\Hackathon-CMPP\bin\Debug\net9.0\Hackathon-CMPP.dll
+C:\Users\maxwe\Desktop\Hackathon-CMPP\bin\Debug\net9.0\Hackathon-CMPP.pdb
+C:\Users\maxwe\Desktop\Hackathon-CMPP\obj\Debug\net9.0\Hackathon-CMPP.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\maxwe\Desktop\Hackathon-CMPP\obj\Debug\net9.0\Hackathon-CMPP.AssemblyInfoInputs.cache
+C:\Users\maxwe\Desktop\Hackathon-CMPP\obj\Debug\net9.0\Hackathon-CMPP.AssemblyInfo.cs
+C:\Users\maxwe\Desktop\Hackathon-CMPP\obj\Debug\net9.0\Hackathon-CMPP.csproj.CoreCompileInputs.cache
+C:\Users\maxwe\Desktop\Hackathon-CMPP\obj\Debug\net9.0\Hackathon-CMPP.sourcelink.json
+C:\Users\maxwe\Desktop\Hackathon-CMPP\obj\Debug\net9.0\Hackathon-CMPP.dll
+C:\Users\maxwe\Desktop\Hackathon-CMPP\obj\Debug\net9.0\refint\Hackathon-CMPP.dll
+C:\Users\maxwe\Desktop\Hackathon-CMPP\obj\Debug\net9.0\Hackathon-CMPP.pdb
+C:\Users\maxwe\Desktop\Hackathon-CMPP\obj\Debug\net9.0\Hackathon-CMPP.genruntimeconfig.cache
+C:\Users\maxwe\Desktop\Hackathon-CMPP\obj\Debug\net9.0\ref\Hackathon-CMPP.dll
